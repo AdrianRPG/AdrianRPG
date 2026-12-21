@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 444" width="1200" height="444"><title>Adrian Pérez Galindo · Lima to Ohio to Nebraska to Miami · B.A. in Computer Science at FIU</title><defs><linearGradient id="bg"><stop stop-color="#071526"/><stop offset="1" stop-color="#0a3040"/></linearGradient><linearGradient id="ink" x2="0" y2="1" gradientUnits="userSpaceOnUse" gradientTransform="scale(1 540)"><stop stop-color="#55cebc"/><stop offset=".5" stop-color="#befff0"/><stop offset="1" stop-color="#2e918e"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#88f9dd" opacity=".17"/></pattern><clipPath id="edge"><rect width="1200" height="444" rx="25"/></clipPath><linearGradient id="beam"><stop stop-color="#6cefd6" stop-opacity="0"/><stop offset=".5" stop-color="#cefff8"/><stop offset="1" stop-color="#6cefd6" stop-opacity="0"/></linearGradient><linearGradient id="haze" x2="0" y2="1"><stop stop-color="#60ffde" stop-opacity="0"/><stop offset="1" stop-color="#60ffde" stop-opacity=".14"/></linearGradient></defs><style>
+.ring{transform-origin:946px 231px;animation:orbit 46s linear infinite}
+.back{animation-direction:reverse;animation-duration:34s}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.scan{opacity:0;animation:scan 7.5s linear infinite}
+@keyframes scan{0%{transform:translateY(24px);opacity:0}8%{opacity:.85}51%{opacity:.85}60%,100%{transform:translateY(450px);opacity:0}}
+.row{animation:shift 7.5s ease-in-out infinite}
+@keyframes shift{0%,91%,100%{transform:translateX(0);opacity:1}94%{transform:translateX(1.8px);opacity:.74}97%{transform:translateX(-1px);opacity:.92}}
+.spark{opacity:0;animation:travel 8s linear infinite}
+@keyframes travel{0%,5%{stroke-dashoffset:0;opacity:0}8%{stroke-dashoffset:0;opacity:1}88%{stroke-dashoffset:-1000;opacity:1}91%,100%{stroke-dashoffset:-1000;opacity:0}}
+.pulse{opacity:0;transform-box:fill-box;transform-origin:center;animation:pulse 8s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.65);opacity:0}1%{opacity:1}11%,100%{opacity:0;transform:scale(2.25)}}
+@media(prefers-reduced-motion:reduce){.ring,.scan,.row,.spark,.pulse{animation:none}}
+</style><g clip-path="url(#edge)"><rect width="1200" height="444" fill="url(#bg)"/><rect x="633" width="567" height="444" fill="url(#grid)"/><circle cx="946" cy="231" r="174" stroke="#58eed3" stroke-opacity=".19" fill="none"/><circle cx="946" cy="231" r="199" stroke="#58eed3" stroke-opacity=".19" fill="none"/><circle cx="946" cy="231" r="225" stroke="#58eed3" stroke-opacity=".19" fill="none"/><g fill="none" stroke-linecap="round" stroke-width="2"><circle class="ring" cx="946" cy="231" r="225" stroke="#63f2dc" stroke-opacity=".54" stroke-dasharray="101 175 4 64 28 99"/><circle class="ring back" cx="946" cy="231" r="199" stroke="#ffac73" stroke-opacity=".52" stroke-dasharray="22 112 2 280.8"/></g><g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#70ecd1" letter-spacing="2"><text x="54" y="65" font-weight="bold">@AdrianRPG</text><path d="M219 59h330" stroke="#396372"/><text x="575" y="65" fill="#ffac73">FIU / 27</text><g font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="85" letter-spacing="-3" fill="#f3fafc"><text x="49" y="163">Adrian</text><text x="49" y="249">Pérez Galindo<tspan fill="#ffac73">.</tspan></text></g><text x="55" y="307" font-size="21" letter-spacing="0" fill="#afe2e3">B.A. in Computer Science <tspan fill="#ffac73">/</tspan> Software, AI, &amp; Systems</text><path d="M92 376 C140 376 183 363 247 363 S355 376 418 376 S530 363 585 363" fill="none" stroke="#70ecd1" stroke-width="2" stroke-dasharray="6 8"></path><circle cx="92" cy="376" r="10" fill="#ffac73" opacity=".16"/><circle cx="92" cy="376" r="5" fill="#ffac73"/><text x="92" y="412" font-size="19" text-anchor="middle">LIMA</text><circle cx="247" cy="363" r="10" fill="#ffac73" opacity=".16"/><circle cx="247" cy="363" r="5" fill="#ffac73"/><text x="247" y="412" font-size="19" text-anchor="middle">OHIO</text><circle cx="418" cy="376" r="10" fill="#ffac73" opacity=".16"/><circle cx="418" cy="376" r="5" fill="#ffac73"/><text x="418" y="412" font-size="19" text-anchor="middle">NEBRASKA</text><circle cx="585" cy="363" r="10" fill="#ffac73" opacity=".16"/><circle cx="585" cy="363" r="5" fill="#ffac73"/><text x="585" y="412" font-size="19" text-anchor="middle">MIAMI</text><circle class="pulse" style="animation-delay:0.560s" cx="92" cy="376" r="8" fill="none" stroke="#ffac73" stroke-width="1.3"/><circle class="pulse" style="animation-delay:2.572s" cx="247" cy="363" r="8" fill="none" stroke="#ffac73" stroke-width="1.3"/><circle class="pulse" style="animation-delay:4.792s" cx="418" cy="376" r="8" fill="none" stroke="#ffac73" stroke-width="1.3"/><circle class="pulse" style="animation-delay:6.960s" cx="585" cy="363" r="8" fill="none" stroke="#ffac73" stroke-width="1.3"/><g opacity="0.16"><path class="spark" d="M92 376 C140 376 183 363 247 363 S355 376 418 376 S530 363 585 363" pathLength="1000" fill="none" stroke="#75ffdb" stroke-width="19" stroke-linecap="round" stroke-dasharray=".1 1100"/></g><g opacity="0.52"><path class="spark" d="M92 376 C140 376 183 363 247 363 S355 376 418 376 S530 363 585 363" pathLength="1000" fill="none" stroke="#7dffe4" stroke-width="11" stroke-linecap="round" stroke-dasharray=".1 1100"/></g><g opacity="1"><path class="spark" d="M92 376 C140 376 183 363 247 363 S355 376 418 376 S530 363 585 363" pathLength="1000" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-dasharray=".1 1100"/></g></g><g transform="translate(686 15) scale(.797)" xml:space="preserve" font-family="DejaVu Sans Mono,Courier New,monospace" font-weight="bold" font-size="7.6" fill="url(#ink)"><text x="0" y="0" class="row" style="animation-delay:-7.145s"></text>
+<text x="0" y="7" class="row" style="animation-delay:-7.086s"></text>
+<text x="0" y="14" class="row" style="animation-delay:-7.027s"></text>
+<text x="0" y="21" class="row" style="animation-delay:-6.968s"></text>
+<text x="0" y="28" class="row" style="animation-delay:-6.909s">                                                   .. + .  +.   .   .+</text>
+<text x="0" y="35" class="row" style="animation-delay:-6.850s">                                               + .  +.   .   .+  . + .  +.</text>
+<text x="0" y="42" class="row" style="animation-delay:-6.791s">                                           :. .   .   .+  . + .  +.   .   .+  +o</text>
+<text x="0" y="49" class="row" style="animation-delay:-6.733s">                                       .   .   .+  . + .  +.   .   .+  . + .  +:=</text>
+<text x="0" y="56" class="row" style="animation-delay:-6.674s">                                    .   .+  . + .  +.   .   .+  . + .  +.   .   .:</text>
+<text x="0" y="63" class="row" style="animation-delay:-6.615s">                            =    .+  . + .  +.   .   .+  . + .  +.   .   .+  . + . o</text>
+<text x="0" y="70" class="row" style="animation-delay:-6.556s">                           :  . + .  +.   .   .+  . + .  +.   .   .+  . + .  +.   . +</text>
+<text x="0" y="77" class="row" style="animation-delay:-6.497s">                         + .  +.   .   .+  . + .  +.   .   .+  . + .  +.   .   .+  . :</text>
+<text x="0" y="84" class="row" style="animation-delay:-6.438s">                       ::   .   .+  . + .  +.   .   .+  . + .  +.   .   .+  . + .  +.</text>
+<text x="0" y="91" class="row" style="animation-delay:-6.379s">                      .. .+  . + .  +.   .   .+  . + .  +.   .   .+  . + .  +.   .   .+</text>
+<text x="0" y="98" class="row" style="animation-delay:-6.320s">                     .  + .  +.   .   .+  . + .  +.   .   .+  . + .  +.   .   .+  . + . .</text>
+<text x="0" y="105" class="row" style="animation-delay:-6.261s">                     .+.   .   .+  . + .  +.   .   .+  . + .  +.   .   .+  . + .  +.   .</text>
+<text x="0" y="112" class="row" style="animation-delay:-6.202s">                     .  .+  . + .  +.   ..  .+  . + .  +.   .   .+  . + .  +.   .   .+  .</text>
+<text x="0" y="119" class="row" style="animation-delay:-6.143s">                    :. + .  +.    ..:+++:+:...  +.   .   .+  . + .  +.   .   .+  . + .  +.</text>
+<text x="0" y="126" class="row" style="animation-delay:-6.084s">                    .+.   .   .+.::+=++=====+:..  .+  . + .  +.   .   .+  . + .  +.   .   .</text>
+<text x="0" y="133" class="row" style="animation-delay:-6.025s">                       .+  . + .:++++==o*oooooo=+. .  +.   .   .+  . + .  +.   .   .+  . +</text>
+<text x="0" y="140" class="row" style="animation-delay:-5.966s">                    . + .  +.  .:++==o=ooo*oo=oo==++.   .+  . + .  +.   .   .+  . + .  +.</text>
+<text x="0" y="147" class="row" style="animation-delay:-5.907s">                    +.   .   ..:++=++=oo**ooooooo+==++:: .  +.   .   .+  . + .  +.   .   .+</text>
+<text x="0" y="154" class="row" style="animation-delay:-5.849s">                      .+  . + :::++==ooooo****ooooooo++::..   .+  . + .  +.   .   .+  . + . .</text>
+<text x="0" y="161" class="row" style="animation-delay:-5.790s">                     + .  +.  .::+========o=oooooo===++++:.  + .  +.   .   .+  . + .  +.   .+</text>
+<text x="0" y="168" class="row" style="animation-delay:-5.731s">                        .   . ::++=ooo**oooo***ooooooo==++:..   .   .+  . + .  +.   .   .+  o</text>
+<text x="0" y="175" class="row" style="animation-delay:-5.672s">                         . + . .+=o**o**%%%%******%******o+::..  . + .  +.   .   .+  . + .</text>
+<text x="0" y="182" class="row" style="animation-delay:-5.613s">                         :.   ..:++=oo*%%%##%%%#%%%%%%%***o=+:   +.   .   .+  . + .  +.   .</text>
+<text x="0" y="189" class="row" style="animation-delay:-5.554s">                           .+  . + . +=o*%###%%#%%%%%%%%%%%o=+:.   .+  . + .  +.   .   .+</text>
+<text x="0" y="196" class="row" style="animation-delay:-5.495s">                          : .::::.  .  :=****%%%%**ooo==++=oo=+.. + .  +.   .   .+  . + .</text>
+<text x="0" y="203" class="row" style="animation-delay:-5.436s">                          =.:+:...:... +.+o***oo==+. .+  . + . ...   .   .+  . + .  +.   ..</text>
+<text x="0" y="210" class="row" style="animation-delay:-5.377s">                          =:+:  +..  +...:=o*%*o=+....  .  ..:::...+  . + .  +.   .   .+</text>
+<text x="0" y="217" class="row" style="animation-delay:-5.318s">                          ::+.+.+%..   ::.+*%#%o=++:::..::++:..+oo==. +.   .   .+  . + .</text>
+<text x="0" y="224" class="row" style="animation-delay:-5.259s">                           =+.  :+=::..:::+***o====+:.+=:.  . ..+====+: .+ .:.+ .  +.   .:</text>
+<text x="0" y="231" class="row" style="animation-delay:-5.200s">                           +++:+=o==+++=+:o***o=+==+++===.   +  .+=oo===+++=:.   .   .+</text>
+<text x="0" y="238" class="row" style="animation-delay:-5.141s">                          +===o=oooooo++:=*%*o======++=ooo=++::.:++=oooo=+++: .+  . + .</text>
+<text x="0" y="245" class="row" style="animation-delay:-5.082s">                          =o=oo****oo==+=***ooooo===o***ooooooo=ooo***o====+++ .  +.  :::=</text>
+<text x="0" y="252" class="row" style="animation-delay:-5.023s">                         +=o******oooo=+o*%%*ooooooo***%%%%%*******o**oo==++:   .+=oooo=+=</text>
+<text x="0" y="259" class="row" style="animation-delay:-4.965s">                         =o*********o=+o%%%*oooo**o***%%%%%%%%%%*******==++++.+ =o*o*ooooo</text>
+<text x="0" y="266" class="row" style="animation-delay:-4.906s">                        +ooo**%%%***o=o%%%%**oo=oo*%%#%%%%###%%%%%%%oooo=+=+: ..oo=o%%o**o</text>
+<text x="0" y="273" class="row" style="animation-delay:-4.847s">                        ++o*%%*%%%**o=o%###%*o====**%%####%%%%###%%%***o+:++: :++.+%%%o*o*</text>
+<text x="0" y="280" class="row" style="animation-delay:-4.788s">                       ..=oo*%%%%%*=++o%#%%*****=+=*%#########%%%%%%%oo=++++..==++:=*%ooo</text>
+<text x="0" y="287" class="row" style="animation-delay:-4.729s">                         :=o*%%****==+:o***o=o***o=**%####@###%%#%***oo==:+:::oo=o==o*%o</text>
+<text x="0" y="294" class="row" style="animation-delay:-4.670s">                         .=ooooo*oo=:..++=++:.+**++**%##%######%%%**oo=+++++:+=o**oo=**</text>
+<text x="0" y="301" class="row" style="animation-delay:-4.611s">                          :=====++++::::=o***o::+=**%**%%%##%%%%%**ooo==++:..===o=+=*%*</text>
+<text x="0" y="308" class="row" style="animation-delay:-4.552s">                        . +=+.....:+..+=o*ooooo=o*oo**%%%**%#%%%**ooooo+++::+==***oo*o</text>
+<text x="0" y="315" class="row" style="animation-delay:-4.493s">                         .::...:::::+=oo=+o*oo*=++++=====o*o%*******=o==+++:+=ooo*oo</text>
+<text x="0" y="322" class="row" style="animation-delay:-4.434s">                         ++:++=:.::+++=ooo*%**oo*oo:+:::++=oo****oooooo=+:::+=%**</text>
+<text x="0" y="329" class="row" style="animation-delay:-4.375s">                          +:++=+:..::++===============+ ::=oo*oo****o===+::+. .</text>
+<text x="0" y="336" class="row" style="animation-delay:-4.316s">                          .++=o=+::+=oo****%*o===++:. .:+=oooooo**ooooo==:::..</text>
+<text x="0" y="343" class="row" style="animation-delay:-4.257s">                         . +:++===o=oo%%%%*%***oo++===oooooooooo***ooo=+:::::.</text>
+<text x="0" y="350" class="row" style="animation-delay:-4.198s">                          ..:+==+==oo*%**%%%%%*******oo*****+=o****ooo=+:+.:.</text>
+<text x="0" y="357" class="row" style="animation-delay:-4.139s">                           .:.++==oo==o=++o*o***%%*******oo==oo**oooo==:::::..</text>
+<text x="0" y="364" class="row" style="animation-delay:-4.081s">                             .+====oo**o==o*%%%*******o***ooooo***o*=++:+++.. :=</text>
+<text x="0" y="371" class="row" style="animation-delay:-4.022s">                             .:++=ooooooo*%%**%%***o*****o==oo***o=o=+++:+: +.o##%</text>
+<text x="0" y="378" class="row" style="animation-delay:-3.963s">                             +:+======o**oo*%%%%o******o=oo=o*oo=oo=+:++++.  +@@@@*</text>
+<text x="0" y="385" class="row" style="animation-delay:-3.904s">                              ...::=o==*=*o*********o*oo==o======+::++===. :#@@@@@@:</text>
+<text x="0" y="392" class="row" style="animation-delay:-3.845s">                              +...+++=ooo==ooooo*ooo**oo+======...++=o==:.o@@@@@@@@#</text>
+<text x="0" y="399" class="row" style="animation-delay:-3.786s">                                  .:++=:+:=ooo++=oooo====+++. .:+===oo=++#@@@@@@@@@@*.</text>
+<text x="0" y="406" class="row" style="animation-delay:-3.727s">                                  .:.....:=:+=+++++++=+:.  .:+====ooo=+*@@@@@@@@@@@@@o.</text>
+<text x="0" y="413" class="row" style="animation-delay:-3.668s">                                  +.   . ...:++:.:..  + .::+===ooooo+o@@@@@@@@@@@@@@@#*+</text>
+<text x="0" y="420" class="row" style="animation-delay:-3.609s">                                   ..+  . + .  +.   .:::+=+==oo*o==+%@@@@@@@@@@@@@@@@@#oo:</text>
+<text x="0" y="427" class="row" style="animation-delay:-3.550s">                                  o:.:+++:...::+:+++===+==oo**oo==o@@@@@@@@@@@@@@@@@@@@#%#:</text>
+<text x="0" y="434" class="row" style="animation-delay:-3.491s">                                   +::++=====+===ooo===ooo*oooo=o@@@@@@@@@@@@@@@@@@@@@@%###o+.</text>
+<text x="0" y="441" class="row" style="animation-delay:-3.432s">                                @#%+::++======ooo==oooooooooooo%@@@@@@@@@@@@@@@@@@@@@@@#@@#%%*=:.</text>
+<text x="0" y="448" class="row" style="animation-delay:-3.373s">                              *@%**+++++++==oo==oooooooooooo=%@@@@@@@@@@@@@@@@@@@@@@@@@@#######%o::</text>
+<text x="0" y="455" class="row" style="animation-delay:-3.314s">                            :*##%*=+++++==o====ooo=oooooo==*@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@@######*:</text>
+<text x="0" y="462" class="row" style="animation-delay:-3.255s">                          .:%@@#*++=+========oo===oooo===o#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%##%o..</text>
+<text x="0" y="469" class="row" style="animation-delay:-3.197s">                        ***#@@#*=+=o=====ooo=====oo====*#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@@#######%%o=oo</text>
+<text x="0" y="476" class="row" style="animation-delay:-3.138s">                      ***#@@@@%o=o=o=oooo=======+=+==*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#%%%###%****</text>
+<text x="0" y="483" class="row" style="animation-delay:-3.079s">                    %%%%%@@@@#*ooo*o=oooo====+++++=%@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@@@@@@@@@@@@@@##%%%%%%*oo</text>
+<text x="0" y="490" class="row" style="animation-delay:-3.020s">                   %%***@@@@#%**%%*o+o**oo======o%@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@@@@@@@@@@@@@@@@@@@####%%%**%%</text>
+<text x="0" y="497" class="row" style="animation-delay:-2.961s">                 %%*o**@@@@#####%*o:+o*ooooooo=%@@@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@@@@@@@@@@@@@@@#@@@@@@######%*****%</text>
+<text x="0" y="504" class="row" style="animation-delay:-2.902s">                %*****%@@@@@@###%o:+==ooooooo#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#####@@@@@@@@@##@@###%#%%%%%****</text>
+<text x="0" y="511" class="row" style="animation-delay:-2.843s">              %%%**o*#@@@@@@@@@@@+=+=ooo==*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@@####@@@@@@@@@@##%####%%%%**%**</text>
+<text x="0" y="518" class="row" style="animation-delay:-2.784s">             %%#%**%#@@@@@@@@@@@#+o===ooo@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@####@@@##@@@@@##########%##%*******</text>
+<text x="0" y="525" class="row" style="animation-delay:-2.725s">             *%#%%*#@##@@@@###@@#=o==o#@@@@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#####@@##@@@@@###@@##%%%%%%%o****</text>
+<text x="0" y="532" class="row" style="animation-delay:-2.666s">            %%##%**%#@@@######@@%+o*#@@@@@#**o@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@@####@@@@@@@@@@##%%%%#%%%****o</text>
+<text x="0" y="539" class="row" style="animation-delay:-2.607s">            %#%%%%*%%*@@@@@@######@@@@@@##%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@###@@@@##@@@@@#@#####%%####%oo**</text>
+<text x="0" y="546" class="row" style="animation-delay:-2.548s">           *%####%*%***###@@@##@@@@@@@@@#@@@@@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@####@@@###@@@@##%##@@#%%%***</text>
+<text x="0" y="553" class="row" style="animation-delay:-2.489s">          *%###%%%*%%%o%**%@@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@####@@@###@@@@#@@@@@@#@@####*%%</text>
+<text x="0" y="560" class="row" style="animation-delay:-2.430s">          %%#%##%%%*%%%%%%%%@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#######%%%%%%#%#@@@@@@@@@@@@##@#%%</text>
+<text x="0" y="567" class="row" style="animation-delay:-2.371s">         **%###%%%%%%%%*%%###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@####%#%####%#@@@@@@@@@@@@@@@@@@@%#</text>
+<text x="0" y="574" class="row" style="animation-delay:-2.313s">        **%###*%%%%%%%%%%#@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@@#####@@#@@@@@@@@@@@@@@@@@@@@#####</text>
+<text x="0" y="581" class="row" style="animation-delay:-2.254s">        %%*#%%%%#%%*%###%###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@#@@@@###@@@@@@@@@@@@@@@@@@@######%</text>
+</g><g class="scan"><rect x="755" y="-34" width="385" height="34" fill="url(#haze)" opacity=".5"/><rect x="708" y="-1" width="477" height="2" fill="url(#beam)"/></g></g></svg>
